@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tuneping is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://tuneping.com
+Tuneping provides a live JSON index of what internet radio stations are currently playing, offering station, artist, title and timestamp metadata refreshed every 20‑60 seconds. The service delivers searchable now‑playing data, play history, wishlists and webhook alerts without any audio content.
+
+**Areas:** Internet Radio · API · Airplay Search · Play History · Wishlist Alerts · Music Metadata
+
+## Tuneping on APIs.io
+
+Everything profiled for Tuneping is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tuneping-com/](https://apis.io/providers/tuneping-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [Tuneping Account API](https://apis.io/apis/tuneping-com/tuneping-com-account-api/) — The account API from Tuneping, for account.
+- [Tuneping Artists API](https://apis.io/apis/tuneping-com/tuneping-com-artists-api/) — The artists API from Tuneping, for artists.
+- [Tuneping Charts API](https://apis.io/apis/tuneping-com/tuneping-com-charts-api/) — The charts API from Tuneping, for charts.
+- [Tuneping Health API](https://apis.io/apis/tuneping-com/tuneping-com-health-api/) — The health API from Tuneping, for health.
+- [Tuneping History API](https://apis.io/apis/tuneping-com/tuneping-com-history-api/) — The history API from Tuneping, for history.
+- [Tuneping Now Playing API](https://apis.io/apis/tuneping-com/tuneping-com-now-playing-api/) — The now-playing API from Tuneping, for now-playing.
+- [Tuneping Search API](https://apis.io/apis/tuneping-com/tuneping-com-search-api/) — The search API from Tuneping, for search.
+- [Tuneping Stations API](https://apis.io/apis/tuneping-com/tuneping-com-stations-api/) — The stations API from Tuneping, for stations.
+- [Tuneping Stream API](https://apis.io/apis/tuneping-com/tuneping-com-stream-api/) — The stream API from Tuneping, for stream.
+- [Tuneping Tracks API](https://apis.io/apis/tuneping-com/tuneping-com-tracks-api/) — The tracks API from Tuneping, for tracks.
+- [Tuneping Webhooks API](https://apis.io/apis/tuneping-com/tuneping-com-webhooks-api/) — The webhooks API from Tuneping, for webhooks.
+- [Tuneping Wishlists API](https://apis.io/apis/tuneping-com/tuneping-com-wishlists-api/) — The wishlists API from Tuneping, for wishlists.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tuneping Agentic Access](https://apis.io/agentic-access/tuneping-com/tuneping-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Me](https://apis.io/schemas/tuneping-com/tuneping-com-me/)
+- [NowPlaying](https://apis.io/schemas/tuneping-com/tuneping-com-now-playing/)
+- [PlaySearchResult](https://apis.io/schemas/tuneping-com/tuneping-com-play-search-result/)
+- [PlaySearchSummary](https://apis.io/schemas/tuneping-com/tuneping-com-play-search-summary/)
+- [Track](https://apis.io/schemas/tuneping-com/tuneping-com-track/)
+- [Wishlist](https://apis.io/schemas/tuneping-com/tuneping-com-wishlist/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tuneping Com Context](https://apis.io/jsonld/tuneping-com/tuneping-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tuneping API Rules](https://apis.io/rules/tuneping-com/tuneping-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tuneping Authentication](https://apis.io/security/tuneping-com/tuneping-com-authentication/)
+- [Tuneping Domain Security](https://apis.io/security/tuneping-com/tuneping-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tuneping.com)
+- [Documentation](https://tuneping.com/docs/)
+- [Pricing](https://tuneping.com/#pricing)
+- [Terms of service](https://tuneping.com/terms/)
+- [Privacy policy](https://tuneping.com/privacy/)
+- [Status](https://tuneping.com/status/)
+
+## API Evangelist rating
+
+**Kin Score 48.1** — developing · rubric 0.30.0 · scored 2026-12-08
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 68.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 36.2 |
+
+**Agent readiness 45.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tuneping-com/](https://apis.io/providers/tuneping-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tuneping: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tuneping-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
